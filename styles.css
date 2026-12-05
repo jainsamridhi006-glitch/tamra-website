@@ -173,12 +173,7 @@ h3 span {
     text-align: center;
     overflow: hidden;
 
-    background-image:
-        linear-gradient(
-            rgba(35, 18, 20, .48),
-            rgba(35, 18, 20, .48)
-        ),
-        url("./cover.jpg.jpeg");
+   background-image: url("https://jainsamridhi006-glitch.github.io/tamra-website/cover.jpg.jpeg");
 
     background-size: cover;
     background-position: center;
