@@ -739,7 +739,7 @@ header nav a:hover {
 /* TAMRA HERO BACKGROUND */
 
 .hero {
-    background-image: url("https://cover.jpg/458tfgznj/1796424764557/cover.jpg.jpeg");
+    background-image: url("https://cover.jpg");
     background-size: cover;
     background-position: center center;
     background-repeat: no-repeat;
